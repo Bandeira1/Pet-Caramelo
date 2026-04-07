@@ -66,4 +66,4 @@ O modelo é composto por 6 tabelas que se relacionam entre si:
 
 ---
 
-Feito por [seu nome] — [LinkedIn](#) | [GitHub](#)
+Feito por Victor Bandeira — [LinkedIn](https://www.linkedin.com/in/victor-bandeira-448b1a206/) | [GitHub](https://github.com/Bandeira1)
